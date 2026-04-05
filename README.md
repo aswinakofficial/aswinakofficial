@@ -31,7 +31,6 @@ I engineer end-to-end solutions, bridging the gap between scalable full-stack we
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=000)
-![IBM Watsonx](https://img.shields.io/badge/IBM%20Watsonx-052FAD.svg?style=for-the-badge&logo=IBM&logoColor=white)
 
 **Data Engineering & Analytics:**
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
