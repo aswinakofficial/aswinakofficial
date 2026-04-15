@@ -1,26 +1,31 @@
 <h1 align="center">Hi there, I'm Aswin 👋</h1>
 
-<h3 align="center">Data & AI Specialist | Full-Stack Software Engineer</h3>
+<h3 align="center">AI Engineer | Backend & Full-Stack Systems Builder</h3>
 
 ---
 
 ## 👨‍💻 About Me
 
-I engineer end-to-end solutions, bridging the gap between scalable full-stack web architectures and advanced Enterprise AI. Currently operating out of Kochi, I specialize in building production-grade data pipelines, orchestrating Agentic AI workflows, and developing modern user interfaces.
+I design and build **enterprise-grade software systems** that combine scalable backend architectures, modern web applications, and advanced AI capabilities.
 
-- 🏢 Engineering automated vulnerability scanning, data solutions, and global compliance workflows at **EY GDS**.
-- 🧠 Deeply focused on **Agentic AI** frameworks (LangGraph/CrewAI) and **Databricks** for unstructured document harvesting and Retrieval-Augmented Generation (RAG).
-- 💻 Architecting complete systems from modern frontend interfaces to robust backend microservices.
-- 💡 Passionate about applying AI to **Source-to-Pay (S2P)** workflows, IoT integration, and process automation.
+Based in India, I work across the full stack — from crafting high-performance APIs to orchestrating intelligent AI systems and data pipelines.
+
+- 🚀 Open to **freelance projects, consulting, and full-time opportunities**
+- 🧠 Specializing in **Agentic AI, LLM systems, and Retrieval-Augmented Generation (RAG)**
+- ⚙️ Building **scalable backend systems, microservices, and cloud-native architectures**
+- 🔄 Developing **data pipelines, automation workflows, and intelligent processing systems**
+- 💻 Delivering **end-to-end solutions** — from frontend interfaces to backend infrastructure
 - 📫 Reach me at: **aswinakofficial435@gmail.com**
 
 ---
 
-## 🚀 Core Competencies
-* **Enterprise AI:** Agentic Workflows, LLM Orchestration, RAG Implementation, Document Intelligence.
-* **Full-Stack Development:** Cloud-native web applications, RESTful APIs, modern UI/UX, responsive design.
-* **Data Engineering:** High-volume ETL pipelines, vector embeddings, Databricks/Spark optimization.
-* **DevOps & Infra:** Containerization (Docker/K8s), CI/CD automation, Linux server management.
+## 🚀 What I Bring
+
+* **AI Systems & Agentic Workflows:** LLM orchestration, multi-agent systems, RAG pipelines, document intelligence  
+* **Backend Engineering:** High-performance APIs, microservices, distributed systems, scalable architecture  
+* **Data Engineering:** ETL pipelines, data processing, vector databases, real-time & batch workflows  
+* **Full-Stack Development:** Responsive web apps with modern UI/UX and seamless backend integration  
+* **Cloud & DevOps:** Infrastructure as Code (Terraform), configuration management (Ansible), containerization, CI/CD, cloud deployments  
 
 ---
 
@@ -57,8 +62,10 @@ I engineer end-to-end solutions, bridging the gap between scalable full-stack we
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
 
-**Cloud, DevOps & IoT:**
+**Cloud, DevOps & IaC:**
 ![Azure](https://img.shields.io/badge/Azure-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-623CE4?style=for-the-badge&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
