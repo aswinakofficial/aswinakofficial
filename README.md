@@ -15,7 +15,7 @@ Based in India, I work across the full stack — from crafting high-performance 
 - ⚙️ Building **scalable backend systems, microservices, and cloud-native architectures**
 - 🔄 Developing **data pipelines, automation workflows, and intelligent processing systems**
 - 💻 Delivering **end-to-end solutions** — from frontend interfaces to backend infrastructure
-- 📫 Reach me at: **aswinakofficial435@gmail.com**
+- 📫 Reach me at: **aswinak@xpar.in**
 
 ---
 
